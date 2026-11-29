@@ -26,11 +26,19 @@ export interface OAuthClientDBScheme {
     /**
      * Label set by user
      */
-    lable: string;
+    label: string;
+    /**
+     * Unique JSON Web Token Identifier
+     */
+    jti: string;
     /**
      * Last time the client interacted with hawk api
      */
     lastUsedAt: Date | null;
+    /**
+     * Date and time when the grant was revoked
+     */
+    revokedAt: Date | null;
     /**
      * Usage count
      */
