@@ -1,11 +1,11 @@
 {
   "name": "@hawk.so/types",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "TypeScript definitions for Hawk",
   "types": "build/index.d.ts",
   "main": "build/index.js",
   "repository": "https://github.com/codex-team/hawk.types.git",
-  "license": "AGPL-3.0-only",
+  "license": "MIT",
   "engines": {
     "node": "24.x",
     "yarn": ">=1.22.0"
