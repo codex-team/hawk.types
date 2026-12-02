@@ -4,7 +4,7 @@ import type { ObjectId } from 'bson';
  */
 export type TokenPermissions = 'read' | 'write';
 /**
- * Database representation of active to oauth client
+ * Database representation of a user-authorized OAuth client grant.
  */
 export interface OAuthClientDBScheme {
     /**
@@ -12,37 +12,45 @@ export interface OAuthClientDBScheme {
      */
     _id: ObjectId;
     /**
-     * Token owner id
+     * Token owner ID for the user who authorized this client.
      */
     userId: string;
     /**
-     * User agent id
+     * OAuth client identifier.
      */
     clientId: string;
     /**
-     * What client is allowed to do
+     * Hostname from the redirect URI used when the grant was authorized.
      */
-    permissions: TokenPermissions[];
+    redirectHost?: string;
     /**
-     * Label set by user
+     * OAuth scopes granted to this client.
      */
-    label: string;
+    scopes?: string[];
     /**
-     * Unique JSON Web Token Identifier
+     * What the granted client is allowed to do.
      */
-    jti: string;
+    permissions?: TokenPermissions[];
     /**
-     * Last time the client interacted with hawk api
+     * User-defined grant label.
      */
-    lastUsedAt: Date | null;
+    label?: string;
     /**
-     * Date and time when the grant was revoked
+     * Current refresh-token identifier.
      */
-    revokedAt: Date | null;
+    jti?: string;
     /**
-     * Usage count
+     * Last time the granted client interacted with Hawk API.
      */
-    requestCount: number;
+    lastUsedAt?: Date | null;
+    /**
+     * Date and time when the grant was revoked.
+     */
+    revokedAt?: Date | null;
+    /**
+     * Grant usage count.
+     */
+    requestCount?: number;
     /**
      * Creation date
      */
