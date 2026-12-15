@@ -79,6 +79,16 @@ export interface GroupedEventDBScheme {
    * Task Manager item linked to this event (e.g., GitHub Issue)
    */
   taskManagerItem?: TaskManagerItem;
+
+  /**
+   * Impact score of the event and the scoring run that produced it
+   */
+  impactScore?: {
+    /** Score value in [0, 1] */
+    score: number;
+    /** Start of the scoring run that produced the score, in milliseconds */
+    runAt: number;
+  };
 }
 
 /**
