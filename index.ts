@@ -1,5 +1,11 @@
 export * from './src/ai/stream';
 
+export * from './src/harness/task';
+export * from './src/harness/run';
+export * from './src/harness/step';
+export * from './src/harness/usage';
+export * from './src/harness/stop';
+
 export * from './src/auth/tokensPair';
 
 export * from './src/base/businessOperation/businessOperation';
