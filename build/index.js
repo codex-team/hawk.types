@@ -15,6 +15,11 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 };
 Object.defineProperty(exports, "__esModule", { value: true });
 __exportStar(require("./src/ai/stream"), exports);
+__exportStar(require("./src/harness/task"), exports);
+__exportStar(require("./src/harness/run"), exports);
+__exportStar(require("./src/harness/step"), exports);
+__exportStar(require("./src/harness/usage"), exports);
+__exportStar(require("./src/harness/stop"), exports);
 __exportStar(require("./src/auth/tokensPair"), exports);
 __exportStar(require("./src/base/businessOperation/businessOperation"), exports);
 __exportStar(require("./src/billing/planProlongrationPayload"), exports);
